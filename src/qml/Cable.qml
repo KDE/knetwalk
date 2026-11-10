@@ -17,7 +17,11 @@ CanvasItem {
             duration: main.rotateDuration
             easing.type: Easing.OutQuad
             onRunningChanged: {
-                if(!running && parent.angle != 0) {
+                // Always report back, even if the net rotation is 0 (e.g. a
+                // left click quickly followed by a right click): the C++ side
+                // tracks the cell as rotating until rotated() is called, and
+                // won't update its sprite or check for completion until then.
+                if(!running) {
                     animate.enabled = false
                     main.rotated(parent.index, parent.angle % 360);
                     animate.enabled = true

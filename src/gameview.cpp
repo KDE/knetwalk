@@ -126,7 +126,9 @@ void GameView::rotated(int index, int angle)
         updateSprite(index);
     }
 
-    if (Settings::autolock()) {
+    // A net rotation of 0 (e.g. a click undone before the animation
+    // finished) leaves the cell where it was: don't lock it
+    if (Settings::autolock() && angle != 0) {
         Q_EMIT lock(index);
     }
     if (rotatingCells.count() == 0) {
