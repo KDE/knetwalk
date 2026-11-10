@@ -62,6 +62,9 @@ GameView::~GameView()
 
 void GameView::startNewGame(uint width, uint height, Wrapping w=NotWrapped)
 {
+    // setSize() destroys the old cells, including any that are still being
+    // rotated: their rotation will never be reported back via rotated()
+    rotatingCells.clear();
     setSize(width, height);
     grid->initializeGrid(width, height, w);
 
