@@ -7,9 +7,8 @@
 var border = 40
 var cellComponent = Qt.createComponent("Cell.qml");
 var cableComponent = Qt.createComponent("Cable.qml");
-var canvasComponent = Qt.createComponent("CanvasItem.qml");
+var nodeComponent = Qt.createComponent("Node.qml");
 var cells = []
-var nodes = []
 
 function overlaySize() {
     var size = (width > height)? height - border : width - border;
@@ -44,11 +43,7 @@ function addCell(cable, type) {
 
 function createNode(type, cell) {
     if(type !== "none") {
-        var node = canvasComponent.createObject(cell);
-        node.spriteKey = cell.type;
-        node.anchors.fill = cell;
-        node.anchors.margins = cell.width / 10;
-        nodes[cell]=node;
+        nodeComponent.createObject(cell, { parentCell: cell });
     }
 }
 
@@ -69,7 +64,6 @@ function setSprite(index, cable, type) {
     cells[index].sprite = cable;
     if (type !== "none"){
         cells[index].type = type;
-        nodes[cells[index]].spriteKey = type;
     }
 }
 
