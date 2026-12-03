@@ -18,6 +18,9 @@
 // Qt
 #include <QGraphicsObject>
 #include <QQmlContext>
+#include <QScreen>
+// Std
+#include <algorithm>
 
 
 GameView::GameView(QWidget *parent) :
@@ -58,6 +61,28 @@ GameView::~GameView()
 {
     delete m_provider;
     delete grid;
+}
+
+QSize GameView::sizeHint() const
+{
+    // The root item of main.qml has no size of its own: it is sized to the
+    // view (SizeRootObjectToView). QQuickWidget::sizeHint() then returns the
+    // widget's current size, which is 0x0 when the main window is sized for
+    // the first time, so with no saved window size the window opened with
+    // room for the menu bar, toolbar and status bar only. Ask for a square
+    // board (the board is not known yet, and the standard ones are square)
+    // of half the screen's shorter side instead, so that it fits on portrait
+    // screens too.
+    // screen() returns nullptr when there is no screen at all (e.g. all
+    // outputs disconnected). The window keeps the size it gets here when a
+    // screen is connected later, so still ask for a playable board.
+    const QScreen *currentScreen = screen();
+    if (!currentScreen) {
+        return QSize(400, 400);
+    }
+    const QSize available = currentScreen->availableGeometry().size();
+    const int side = std::min(available.width(), available.height()) / 2;
+    return QSize(side, side);
 }
 
 void GameView::startNewGame(uint width, uint height, Wrapping w=NotWrapped)
