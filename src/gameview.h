@@ -28,7 +28,7 @@ public:
     int minimumMoves() {return grid->minimumMoves();}
     int cellCount() {return grid->cellCount();}
     KGameThemeProvider* getProvider() {return m_provider;}
-    
+    QSize sizeHint() const override;
 
 
 public Q_SLOTS:
