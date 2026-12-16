@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: knetwalk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"POT-Creation-Date: 2026-12-16 00:59+0000\n"
 "PO-Revision-Date: 2024-06-01 09:02+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: Polish <kde-i18n-doc@kde.org>\n"
@@ -66,7 +66,7 @@ msgstr "Wysokość siatki"
 msgid "Height:"
 msgstr "Wysokość:"
 
-#: gameview.cpp:162
+#: gameview.cpp:167
 #, kde-format
 msgid ""
 "Note: to win the game all terminals <strong>and all <em>cables</em></strong> "
@@ -75,7 +75,7 @@ msgstr ""
 "Uwaga: do wygrania trzeba podłączyć do serwera wszystkie terminale <strong>i "
 "wszystkie <em>kable</em></strong>!"
 
-#: gameview.cpp:165
+#: gameview.cpp:170
 #, kde-format
 msgid "The game is not won yet!"
 msgstr "Gra nie została jeszcze wygrana!"

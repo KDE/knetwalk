@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: knetwalk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"POT-Creation-Date: 2026-12-16 00:59+0000\n"
 "PO-Revision-Date: 2014-06-09 22:29+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -64,7 +64,7 @@ msgstr "Hööchde vun't Gadder"
 msgid "Height:"
 msgstr "Hööchde:"
 
-#: gameview.cpp:162
+#: gameview.cpp:167
 #, kde-format
 msgid ""
 "Note: to win the game all terminals <strong>and all <em>cables</em></strong> "
@@ -73,7 +73,7 @@ msgstr ""
 "Henwies: Dormit Een dat Speel winnen kann, mööt all Konsolen <strong>un all "
 "<em>Kavels</em></strong> na den Server tokoppelt wesen."
 
-#: gameview.cpp:165
+#: gameview.cpp:170
 #, kde-format
 msgid "The game is not won yet!"
 msgstr "Dat Speel is noch nich wunnen!"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdegames\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"POT-Creation-Date: 2026-12-16 00:59+0000\n"
 "PO-Revision-Date: 2014-10-20 19:23+0000\n"
 "Last-Translator: Samir Ribić <Unknown>\n"
 "Language-Team: Bosnian <bs@li.org>\n"
@@ -69,7 +69,7 @@ msgstr "Visina mreže"
 msgid "Height:"
 msgstr "Visina:"
 
-#: gameview.cpp:162
+#: gameview.cpp:167
 #, kde-format
 msgid ""
 "Note: to win the game all terminals <strong>and all <em>cables</em></strong> "
@@ -78,7 +78,7 @@ msgstr ""
 "Napomena: da bi pobijedili u igri, svii terminalo <strong> i svi kablovi "
 "<em> </em> </strong> trebaju se povezati na server!"
 
-#: gameview.cpp:165
+#: gameview.cpp:170
 #, kde-format
 msgid "The game is not won yet!"
 msgstr "Igra još nije dobijena!"

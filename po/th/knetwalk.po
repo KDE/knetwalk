@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"POT-Creation-Date: 2026-12-16 00:59+0000\n"
 "PO-Revision-Date: 2025-03-03 20:07+0700\n"
 "Last-Translator: Pongsakorn S. <kde@xerusion.me>\n"
 "Language-Team: Thai\n"
@@ -64,7 +64,7 @@ msgstr ""
 msgid "Height:"
 msgstr ""
 
-#: gameview.cpp:162
+#: gameview.cpp:167
 #, kde-format
 msgid ""
 "Note: to win the game all terminals <strong>and all <em>cables</em></strong> "
@@ -73,7 +73,7 @@ msgstr ""
 "โปรดทราบ: เพื่อที่จะชนะเกมได้ คุณจะต้องให้<strong>สายเคเบิล<em>ทั้งหมด</em></strong> "
 "เชื่อมต่อเข้าถึงเครื่องคอมพิวเตอร์ทั้งหมด และจะต้องเชื่อมไปถึงเครื่องแม่ข่ายด้วย !"
 
-#: gameview.cpp:165
+#: gameview.cpp:170
 #, kde-format
 msgid "The game is not won yet!"
 msgstr "ยังไม่ชนะเกมนี้ !"
