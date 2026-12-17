@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: knetwalk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 00:59+0000\n"
+"POT-Creation-Date: 2026-12-17 00:57+0000\n"
 "PO-Revision-Date: 2009-10-24 11:08+0700\n"
 "Last-Translator: Morn Met\n"
 "Language-Team: Khmer <kde-i18n-doc@kde.org>\n"
@@ -65,7 +65,7 @@ msgstr ""
 msgid "Height:"
 msgstr ""
 
-#: gameview.cpp:167
+#: gameview.cpp:192
 #, kde-format
 msgid ""
 "Note: to win the game all terminals <strong>and all <em>cables</em></strong> "
@@ -74,7 +74,7 @@ msgstr ""
 "ចំណាំ ៖ ដើម្បី​ឈ្នះ​ល្បែង​នេះ គ្រប់​ស្ថានីយ <strong>និង​<em>ខ្សែ</em></strong> ទាំង​អស់​គឺ​ត្រូវ​តភ្ជាប់​"
 "ទៅ​ម៉ាស៊ីន​បម្រើ !"
 
-#: gameview.cpp:170
+#: gameview.cpp:195
 #, kde-format
 msgid "The game is not won yet!"
 msgstr "ល្បែង មិនទាន់​ឈ្នះ​នៅឡើយ​ទេ !"

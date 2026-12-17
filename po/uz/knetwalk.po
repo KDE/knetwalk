@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: knetwalk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 00:59+0000\n"
+"POT-Creation-Date: 2026-12-17 00:57+0000\n"
 "PO-Revision-Date: 2026-12-12 14:10+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -62,7 +62,7 @@ msgstr "Panjara böyi"
 msgid "Height:"
 msgstr "Böyi:"
 
-#: gameview.cpp:167
+#: gameview.cpp:192
 #, kde-format
 msgid ""
 "Note: to win the game all terminals <strong>and all <em>cables</em></strong> "
@@ -71,7 +71,7 @@ msgstr ""
 "Eslatma: öyinda ğalaba qozoniş uçun barça terminallar <strong>va barça "
 "<em>kabellar</em></strong> serverga ulanişi kerak!"
 
-#: gameview.cpp:170
+#: gameview.cpp:195
 #, kde-format
 msgid "The game is not won yet!"
 msgstr "Öyin hali yutilmadi!"

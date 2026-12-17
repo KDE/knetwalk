@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: knetwalk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 00:59+0000\n"
+"POT-Creation-Date: 2026-12-17 00:57+0000\n"
 "PO-Revision-Date: 2007-08-20 12:20+0545\n"
 "Last-Translator: Nabin Gautam <nabin@mpp.org.np>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -63,14 +63,14 @@ msgstr ""
 msgid "Height:"
 msgstr ""
 
-#: gameview.cpp:167
+#: gameview.cpp:192
 #, kde-format
 msgid ""
 "Note: to win the game all terminals <strong>and all <em>cables</em></strong> "
 "need to be connected to the server!"
 msgstr ""
 
-#: gameview.cpp:170
+#: gameview.cpp:195
 #, kde-format
 msgid "The game is not won yet!"
 msgstr ""

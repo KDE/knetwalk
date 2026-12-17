@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: knetwalk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 00:59+0000\n"
+"POT-Creation-Date: 2026-12-17 00:57+0000\n"
 "PO-Revision-Date: 2026-03-15 09:55+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -65,7 +65,7 @@ msgstr "ارتفاع الشبكة"
 msgid "Height:"
 msgstr "الارتفاع:"
 
-#: gameview.cpp:167
+#: gameview.cpp:192
 #, kde-format
 msgid ""
 "Note: to win the game all terminals <strong>and all <em>cables</em></strong> "
@@ -74,7 +74,7 @@ msgstr ""
 "ملاحظة: لتفوز يجب أن توصل كل الطرفيات و<strong> كل <em>كوابل</em></strong> "
 "بالخادم المركزي!"
 
-#: gameview.cpp:170
+#: gameview.cpp:195
 #, kde-format
 msgid "The game is not won yet!"
 msgstr "لم تربح اللعبة بعد!"

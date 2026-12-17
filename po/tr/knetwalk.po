@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 00:59+0000\n"
+"POT-Creation-Date: 2026-12-17 00:57+0000\n"
 "PO-Revision-Date: 2026-11-23 17:58+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -69,7 +69,7 @@ msgstr "Izgara yüksekliği"
 msgid "Height:"
 msgstr "Yükseklik:"
 
-#: gameview.cpp:167
+#: gameview.cpp:192
 #, kde-format
 msgid ""
 "Note: to win the game all terminals <strong>and all <em>cables</em></strong> "
@@ -78,7 +78,7 @@ msgstr ""
 "Not: oyunu kazanmak için bütün uçbirimleri <strong>ve <em>bütün kabloları</"
 "em></strong> sunuculara bağlamaya gereksiniminiz var!"
 
-#: gameview.cpp:170
+#: gameview.cpp:195
 #, kde-format
 msgid "The game is not won yet!"
 msgstr "Oyun henüz kazanılmadı!"

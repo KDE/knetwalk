@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: knetwalk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 00:59+0000\n"
+"POT-Creation-Date: 2026-12-17 00:57+0000\n"
 "PO-Revision-Date: 2021-07-30 08:08+0300\n"
 "Last-Translator: Stelios <sstavra@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -67,7 +67,7 @@ msgstr "Το ύψος του πίνακα"
 msgid "Height:"
 msgstr "Ύψος:"
 
-#: gameview.cpp:167
+#: gameview.cpp:192
 #, kde-format
 msgid ""
 "Note: to win the game all terminals <strong>and all <em>cables</em></strong> "
@@ -76,7 +76,7 @@ msgstr ""
 "Σημείωση: για να νικήσετε στο παιχνίδι όλα τα τερματικά <strong>και όλα "
 "<em>τα καλώδια</em></strong> πρέπει να συνδεθούν στον εξυπηρετητή!"
 
-#: gameview.cpp:170
+#: gameview.cpp:195
 #, kde-format
 msgid "The game is not won yet!"
 msgstr "Το παιχνίδι δεν κερδήθηκε ακόμη!"
