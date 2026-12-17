@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: knetwalk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"POT-Creation-Date: 2026-12-17 02:59+0000\n"
 "PO-Revision-Date: 2022-08-19 20:36+0700\n"
 "Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -63,7 +63,7 @@ msgstr "Tingginya si kisi"
 msgid "Height:"
 msgstr "Tinggi:"
 
-#: gameview.cpp:162
+#: gameview.cpp:187
 #, kde-format
 msgid ""
 "Note: to win the game all terminals <strong>and all <em>cables</em></strong> "
@@ -72,7 +72,7 @@ msgstr ""
 "Catat: untuk memenangkan permainan semua terminal <strong>dan semua "
 "<em>kabel</em></strong> harus terkoneksi ke server!"
 
-#: gameview.cpp:165
+#: gameview.cpp:190
 #, kde-format
 msgid "The game is not won yet!"
 msgstr "Permainan ini belum menang!"

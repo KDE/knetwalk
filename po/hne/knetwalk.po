@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: knetwalk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"POT-Creation-Date: 2026-12-17 02:59+0000\n"
 "PO-Revision-Date: 2009-02-26 10:49+0530\n"
 "Last-Translator: Ravishankar Shrivastava <raviratlami@aol.in>\n"
 "Language-Team: Hindi <kde-i18n-doc@lists.kde.org>\n"
@@ -65,14 +65,14 @@ msgstr ""
 msgid "Height:"
 msgstr ""
 
-#: gameview.cpp:162
+#: gameview.cpp:187
 #, kde-format
 msgid ""
 "Note: to win the game all terminals <strong>and all <em>cables</em></strong> "
 "need to be connected to the server!"
 msgstr ""
 
-#: gameview.cpp:165
+#: gameview.cpp:190
 #, kde-format
 msgid "The game is not won yet!"
 msgstr "खेल अभी जीते नइ गे हे!"
