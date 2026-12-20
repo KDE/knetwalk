@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 02:59+0000\n"
+"POT-Creation-Date: 2026-12-19 02:55+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -63,7 +63,7 @@ msgstr "网格高度"
 msgid "Height:"
 msgstr "高度："
 
-#: gameview.cpp:187
+#: gameview.cpp:192
 #, kde-format
 msgid ""
 "Note: to win the game all terminals <strong>and all <em>cables</em></strong> "
@@ -72,7 +72,7 @@ msgstr ""
 "注意：要赢得游戏，您需要将所有终端电脑和<strong>所有<em>线缆</em></strong>都"
 "连接到服务器上！"
 
-#: gameview.cpp:190
+#: gameview.cpp:195
 #, kde-format
 msgid "The game is not won yet!"
 msgstr "尚未赢得游戏！"
