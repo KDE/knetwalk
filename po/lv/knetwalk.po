@@ -6,13 +6,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: knetwalk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:57+0000\n"
-"PO-Revision-Date: 2024-10-02 12:02+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -80,13 +81,13 @@ msgstr ""
 #: gameview.cpp:195
 #, kde-format
 msgid "The game is not won yet!"
-msgstr "Spēle vēl nav galā!"
+msgstr "Spēle vēl nav uzvarēta!"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label)
 #: general.ui:17
 #, kde-format
 msgid "Duration for cell to complete one rotation in milliseconds"
-msgstr "Šūnas ilgums milisekundēs, lai pabeigtu vienu rotāciju"
+msgstr "Laiks milisekundēs, kurā šūna veic vienu pagriezienu"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: general.ui:20
@@ -128,7 +129,7 @@ msgstr "Samainīt vietām peles pogas"
 #: knetwalk.kcfg:9
 #, kde-format
 msgid "Default user name"
-msgstr "Noklusētā lietotājvārds"
+msgstr "Noklusējuma lietotājvārds"
 
 #. i18n: ectx: label, entry (PlaySounds), group (General)
 #: knetwalk.kcfg:14
@@ -154,7 +155,7 @@ msgstr ""
 #: knetwalk.kcfg:26
 #, kde-format
 msgid "Duration for cell to complete one rotation."
-msgstr "Šūnas ilgums, lai pabeigtu vienu rotāciju."
+msgstr "Laiks, kurā šūna veic vienu pagriezienu."
 
 #. i18n: ectx: label, entry (Width), group (Custom)
 #: knetwalk.kcfg:34
@@ -198,8 +199,8 @@ msgid ""
 "(C) 2007-2008 Fela Winkelmolen\n"
 "(C) 2013 Ashwin Rajeev"
 msgstr ""
-"(C) 2004—2005 Andi Peredri, uz KDE portēja Thomas Nagy\n"
-"(C) 2007—2008 Fela Winkelmolen\n"
+"(C) 2004–2005 Andi Peredri, uz KDE portēja Thomas Nagy\n"
+"(C) 2007–2008 Fela Winkelmolen\n"
 "(C) 2013 Ashwin Rajeev"
 
 #: main.cpp:53
@@ -250,7 +251,7 @@ msgstr "Brian Croom"
 #: main.cpp:70
 #, kde-format
 msgid "Port to use the QGraphicsView framework"
-msgstr "Portēja, lai izmantotu „QGraphicsView“ satvaru"
+msgstr "Portēja, lai izmantotu „QGraphicsView“ ietvaru"
 
 #: mainwindow.cpp:84
 #, kde-format
@@ -292,13 +293,13 @@ msgstr "Pārvietot lejup"
 #, kde-format
 msgctxt "@action"
 msgid "Turn Clockwise"
-msgstr "Pagriezt pulksteņrādītāju virzienā"
+msgstr "Pagriezt pulksteņrādītāja virzienā"
 
 #: mainwindow.cpp:160
 #, kde-format
 msgctxt "@action"
 msgid "Turn Counterclockwise"
-msgstr "Pagriezt pretēji pulksteņrādītāju virzienam"
+msgstr "Pagriezt pretēji pulksteņrādītāja virzienam"
 
 #: mainwindow.cpp:165
 #, kde-format
@@ -310,7 +311,7 @@ msgstr "Pārslēgt slēgšanu"
 #, kde-format
 msgctxt "@title:tab"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: mainwindow.cpp:177
 #, kde-format
@@ -333,9 +334,12 @@ msgstr "Gājienu sods"
 #, kde-format
 msgid "Your score was %1, you did not make it to the high score list."
 msgid_plural "Your score was %1, you did not make it to the high score list."
-msgstr[0] "Tavs rezultāts ir %1. Tev neizdevās iekļūt labāko rezultātu tabulā."
-msgstr[1] "Tavs rezultāts ir %1. Tev neizdevās iekļūt labāko rezultātu tabulā."
-msgstr[2] "Tavs rezultāts ir %1. Tev neizdevās iekļūt labāko rezultātu tabulā."
+msgstr[0] ""
+"Jūsu rezultāts ir %1. Jums neizdevās iekļūt labāko rezultātu tabulā."
+msgstr[1] ""
+"Jūsu rezultāts ir %1. Jums neizdevās iekļūt labāko rezultātu tabulā."
+msgstr[2] ""
+"Jūsu rezultāts ir %1. Jums neizdevās iekļūt labāko rezultātu tabulā."
 
 #: mainwindow.cpp:273
 #, kde-format
